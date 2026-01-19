@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gita Reflections – A Quiet Space Within</title>
+    <meta
+      name="description"
+      content="A calm, minimal space inspired by the Bhagavad Gita and the teachings of Sri Krishna, for mood-based self‑introspection and gentle reflection."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Serif+Devanagari:wght@400;500&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div class="brand-text">
+            <h1>Gita Reflections</h1>
+            <p class="brand-sanskrit">श्रीमद्भगवद्गीता प्रेरित आत्मचिंतन</p>
+            <p>A Krishna-bhakti space for heartful self-reflection.</p>
+          </div>
+        </div>
+        <div class="header-garland" aria-hidden="true"></div>
+      </header>
+
+      <div class="temple-frame">
+        <main class="app-main">
+        <!-- Landing / Intro -->
+        <section class="panel panel-intro" id="intro-panel">
+          <p class="intro-text">
+            Inspired by the timeless dialogue between Sri Krishna and Arjuna in the Bhagavad Gita,
+            this space offers gentle verses and questions to help you notice what you feel —
+            without judgment, analysis, or pressure to “fix” anything.
+          </p>
+          <p class="intro-text subtle">
+            Choose the mood that feels closest to your present experience.
+          </p>
+          <p class="intro-mantra">
+            यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः — “Wherever Krishna’s guidance is remembered,
+            there arises courage, clarity, and peace.”
+          </p>
+        </section>
+
+        <!-- Mood Selection -->
+        <section class="panel panel-moods" id="mood-panel" aria-label="Select your current mood">
+          <div class="mood-grid">
+            <button class="mood-card" data-mood="happy">
+              <span class="mood-label">Happy</span>
+              <span class="mood-note">Savoring lightness, joy, ease</span>
+            </button>
+            <button class="mood-card" data-mood="sad">
+              <span class="mood-label">Sad</span>
+              <span class="mood-note">Sitting with loss or heaviness</span>
+            </button>
+            <button class="mood-card" data-mood="angry">
+              <span class="mood-label">Angry</span>
+              <span class="mood-note">Feeling heat, injustice, tension</span>
+            </button>
+            <button class="mood-card" data-mood="anxious">
+              <span class="mood-label">Anxious</span>
+              <span class="mood-note">Worry, restlessness, unease</span>
+            </button>
+            <button class="mood-card" data-mood="lazy">
+              <span class="mood-label">Lazy</span>
+              <span class="mood-note">Low energy, slow, unmotivated</span>
+            </button>
+            <button class="mood-card" data-mood="confused">
+              <span class="mood-label">Confused</span>
+              <span class="mood-note">Unclear, in‑between, unsure</span>
+            </button>
+            <button class="mood-card" data-mood="grateful">
+              <span class="mood-label">Grateful</span>
+              <span class="mood-note">Soft appreciation, quiet thanks</span>
+            </button>
+          </div>
+          <p class="helper-text" id="mood-helper">
+            If none fits perfectly, choose the one that feels nearest.
+          </p>
+        </section>
+
+        <!-- Quote & Reflection -->
+        <section class="panel panel-quote hidden" id="quote-panel" aria-live="polite">
+          <div class="quote-header">
+            <p class="current-mood-label" id="current-mood-label"></p>
+            <button class="subtle-link" id="change-mood-btn" type="button">
+              Choose another mood
+            </button>
+          </div>
+
+          <article class="quote-card">
+            <p class="verse-text" id="verse-text"></p>
+            <p class="verse-ref" id="verse-ref"></p>
+            <p class="verse-interpretation" id="verse-interpretation"></p>
+          </article>
+
+          <div class="reflection-section">
+            <p class="reflection-question" id="reflection-question"></p>
+            <textarea
+              id="reflection-input"
+              class="reflection-input"
+              rows="5"
+              placeholder="You may write here if it feels supportive. Nothing is saved to any server."
+            ></textarea>
+            <div class="reflection-actions">
+              <button id="new-quote-btn" class="secondary-button" type="button">
+                Show another verse for this mood
+              </button>
+              <button id="save-reflection-btn" class="primary-button" type="button">
+                Gently save this reflection
+              </button>
+              <p class="save-note" id="save-note">
+                Saved privately in this browser only. You may clear your text at any time.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <p>
+          Remembering the dialogue of Sri Krishna and Arjuna, offered here only as a space for personal
+          reflection and inner bhakti.
+        </p>
+      </footer>
+      </div>
+    </div>
+
+    <script src="quotes.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
